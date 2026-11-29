@@ -8,6 +8,11 @@
 - Small, targeted tests for the specific change are permitted; do not expand them into a full-project run. If a validation command's scope is unclear, inspect its script/configuration before running it.
 - This restriction applies to Atlas and all agent worktrees on it, including child agents. Include it when delegating work. It does not apply to other machines or CI runners.
 
+## CI runs cost money
+
+- When a CI run fails, re-run only the failed jobs (`gh run rerun <run-id> --failed`), never the whole run. Jobs that already passed are billed again on a full re-run.
+- Re-run only when the failure looks transient (runner, network, flake). For a real failure, push a fix instead; the new push starts a fresh run.
+
 ## MCP servers
 
 - All MCP servers are connected through Executor MCP.
