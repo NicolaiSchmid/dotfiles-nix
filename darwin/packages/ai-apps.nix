@@ -55,10 +55,10 @@
 
   t3code = pkgs.stdenv.mkDerivation rec {
     pname = "t3code";
-    version = "0.1.9";
+    version = "0.1.13";
     src = pkgs.fetchurl {
       url = "https://github.com/pingdotgg/t3code/releases/download/v${version}/T3-Code-${version}-arm64.zip";
-      sha256 = "sha256-A+9CbmasWxZwAYhZbBOU9EhYa4q3zDeeHjIbKfLEWX4=";
+      sha256 = "sha256-f0b9KwfJDm/ttiP0clvEAwym6GzoL2mkha1JKMqJNQ0=";
     };
     nativeBuildInputs = [
       pkgs.unzip
@@ -77,10 +77,10 @@
 
   t3codeNightly = pkgs.stdenv.mkDerivation rec {
     pname = "t3code-nightly";
-    version = "0.1.10-nightly.20261116.4787";
+    version = "0.1.14-nightly.20261130.5492";
     src = pkgs.fetchurl {
       url = "https://github.com/pingdotgg/t3code/releases/download/v${version}/T3-Code-${version}-arm64.zip";
-      sha256 = "sha256-9s9FEfHmNo+8xPLPlnDhUYvxMnVwjSso1jDrwGgZzWA=";
+      sha256 = "sha256-9Tt7+hjIO6CcqiosHc6ytIiz3epOsjXYs/ZF5x2eipk=";
     };
     nativeBuildInputs = [
       pkgs.unzip
