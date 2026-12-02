@@ -487,6 +487,7 @@
                   "surfshark"
                   "lulu"
                   "trezor-suite"
+                  "electrum" # BTC multisig wallet (WASC), used with trezor-suite
                   "yaak"
                   "transmission"
                   "jamie"
