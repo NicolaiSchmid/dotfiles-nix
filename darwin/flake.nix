@@ -441,6 +441,7 @@
                   "claude"
                   "cap"
                   "chatgpt"
+                  "grok-bot"
                   "banking-4"
                   "mx-power-gadget"
                   "google-chrome"
