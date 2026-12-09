@@ -53,6 +53,7 @@ with pkgs;
   k6
   imapsync
   azure-cli
+  awscli2 # `aws login --remote` on headless hosts (console sign-in, no static keys)
   railway
   pulumi-bin
 
