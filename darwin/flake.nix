@@ -183,6 +183,8 @@
                   ...
                 }:
                 {
+                  imports = [ ./agents/skills.nix ];
+
                   home = {
                     stateVersion = "24.11";
                     username = hostConfig.username;

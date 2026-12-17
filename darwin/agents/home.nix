@@ -12,6 +12,7 @@
     users.nicolai.imports = [
       ./home-shell.nix
       ./prometheus-client.nix
+      ./skills.nix
     ];
     users.root = import ./home-shell.nix;
   };
