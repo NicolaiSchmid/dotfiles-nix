@@ -15,10 +15,10 @@
 
 ## MCP servers
 
-- All MCP servers are connected through Executor MCP.
-- Treat Executor MCP as the single MCP gateway and registry for tool access.
-- Do not add or configure individual MCP servers directly in Codex, Claude Code, or project-local config unless explicitly requested.
-- When an MCP tool or server appears unavailable, first inspect Executor MCP connectivity, auth, and routing before changing client-side MCP configuration.
+- All MCP servers are connected through June's MCP gateway (`june-gateway`, `https://apis.junepartner.com/mcp`). Executor MCP is no longer used.
+- Treat `june-gateway` as the single MCP gateway: call its `skills` tool with `name: "execute"` first, then find integrations inside `execute` via `tools.search`.
+- Do not add or configure individual MCP servers directly in Codex, Claude Code, or project-local config unless explicitly requested. For T3 Code's agents, change MCP servers with `t3_mcp_server_update`.
+- When an MCP tool or integration appears unavailable, first check `june-gateway` connectivity, auth, and the integration's connection in June before changing client-side MCP configuration.
 - Prefer documenting new MCP wiring in agent-infra so Codex, Claude Code, T3 Code, and other agent surfaces stay aligned.
 
 ## Web pages
