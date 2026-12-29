@@ -21,6 +21,12 @@
 - When an MCP tool or integration appears unavailable, first check `june-gateway` connectivity, auth, and the integration's connection in June before changing client-side MCP configuration.
 - Prefer documenting new MCP wiring in agent-infra so Codex, Claude Code, T3 Code, and other agent surfaces stay aligned.
 
+## Passwords and secrets
+
+- Passwords and other secrets live in Bitwarden; read them with the `bw` CLI.
+- To unlock the vault, get the Bitwarden master password from June: use `june-gateway`'s `vault` tool (call `skills` with `name: "vault"` first). Where `bw-session` is installed, it mints a session without prompting.
+- Never ask for the master password in chat, and never put it or any other secret in a message, commit, task brief, or log.
+
 ## Web pages
 
 - Use `pnpm dlx browse` when you need to fetch web pages with JS or need a full browser.
